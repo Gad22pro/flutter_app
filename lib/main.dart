@@ -13,7 +13,7 @@ class Homepage extends StatefulWidget {
 }
 
 class _HomepageState extends State<Homepage> {
-  String name = "Gad";
+  String name = "Gwiza";
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -29,7 +29,7 @@ class _HomepageState extends State<Homepage> {
               ElevatedButton(
                 onPressed: () {
                   setState(() {
-                    name = "kenedy";
+                    name = "kamali";
                   });
                 },
                 child: const Text("Change Name"),
